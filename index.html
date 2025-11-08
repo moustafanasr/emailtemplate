@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Template with CSS Variables</title>
+    <style type="text/css">
+      /* Web Fonts - Will only work in some email clients */
+      @import url('https://fonts.googleapis.com/css2?family=Glass+Antiqua&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap');
+
+      /* Fallback styles for email clients that don't support web fonts */
+      .glass-antiqua {
+        font-family: 'Glass Antiqua', cursive, Georgia, serif;
+      }
+
+      .roboto {
+        font-family: 'Roboto', Arial, Helvetica, sans-serif;
+      }
+    </style>
+    <!--[if mso]>
+    <style type="text/css">
+        /* Outlook-specific styles */
+        .glass-antiqua {
+            font-family: Georgia, serif !important;
+        }
+        .roboto {
+            font-family: Arial, sans-serif !important;
+        }
+    </style>
+    <![endif]-->
+  </head>
+
+  <body style="margin: 0; padding: 0; background-color: #FBFBF8;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+      style="background-color: #FBFBF8;">
+      <tr>
+        <td align="center" style="padding: 20px 0;">
+          <!-- Logo -->
+          <table role="presentation" width="600" cellspacing="0" cellpadding="0" border="0">
+            <tr>
+              <td align="center" style="padding: 20px 0px;">
+                <img src="./img/ZDENTAL.png" alt="ZDENTAL" style="width: 30%; display: block; border: 0;">
+              </td>
+            </tr>
+          </table>
+
+          <!-- Main Content Container -->
+          <table role="presentation" width="600" cellspacing="0" cellpadding="0" border="0"
+            style="background-color: #F6F4EE; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+            <!-- Header -->
+            <tr>
+              <td style="color: #BB2E26; padding: 0px 0px 10px; text-align: center; position: relative;">
+                <img src="./img/EmailHeader.png" alt="EmailHeader" style="width: 100%; display: block; border: 0;">
+                <h1 class="glass-antiqua"
+                  style="font-size: 52px; line-height: 1.2; font-weight: 400; position: relative; top: -20px; margin: 0;">
+                  Holiday Promotion that will make you SMILE!</h1>
+                <div class="glass-antiqua"
+                  style="font-size: 28px; line-height: 1.4; color: #1B1A18; position: relative; top: -20px;">Ho-Ho-Ho
+                  Season</div>
+              </td>
+            </tr>
+
+            <!-- Content -->
+            <tr>
+              <td style="padding: 0px 30px; color: #004B71; line-height: 1.6;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td class="roboto"
+                      style="color: #1B1A18; margin-top: 0; font-size: 20px; line-height: 1; font-weight: 900; text-align: center;">
+                      <p style="margin: 0 0 15px 0;">This promotion is for our Friends & Family group that have
+                        purchased and enjoyed our Z Sonic Toothbrushes and/or our Z Dental Water Flossers.</p>
+                      <span
+                        style="color: #1B1A18; margin: 20px auto 0px; font-size: 20px; font-weight: 300; display: block; width: fit-content;">The
+                        below offers are available using</span>
+                      <span
+                        style="color: #1B1A18; margin: 20px auto 0px; font-size: 20px; font-weight: 300; display: block; width: fit-content;">Promotion
+                        Code</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" style="padding: 20px 0;">
+                      <div
+                        style="display: inline-block; padding: 16px 25px; background: #FBFBF8; border: 2px solid #50716D; border-radius: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 28px; font-weight: 900; color: #1B1A18; text-align: center;">
+                        Holiday25
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding-bottom: 30px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td style="position: relative; width: 100%;">
+                      <img src="./img/ProgramsHoliday.png" alt="ProgramsHoliday"
+                        style="width: 100%; position: relative; top: 6px; display: block; border: 0;">
+                      <div style="position: absolute; width: 100%; text-align: center; bottom: 10px;">
+                        <h2 class="roboto"
+                          style="padding-bottom: 10px; font-size: 22px; font-weight: 500; color: #FFFFFF; text-align: center; margin: 0;">
+                          Only while supplies last!</h2>
+                        <h2 class="roboto"
+                          style="padding-bottom: 10px; font-size: 22px; font-weight: 500; color: #FFFFFF; text-align: center; margin: 0;">
+                          Promotion Expires on January 10th, 2026</h2>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <!-- Program 1 -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+                  style="padding: 0px 30px;">
+                  <tr>
+                    <td style="position: relative;">
+                      <h2 class="glass-antiqua"
+                        style="position: absolute; top: 40%; left: 50%; transform: translate(-50%,-50%); font-size: 38px; color: #BB2E26; font-weight: 400; margin: 0;">
+                        Program 1</h2>
+                      <img src="./img/Full_Width_Image.png" alt="Full_Width_Image"
+                        style="width: 100%; display: block; border: 0;">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                        <tr>
+                          <td width="180" valign="top" style="padding: 20px 10px 0 0;">
+                            <img src="./img/BlankHoliday-1.png" alt="BlankHoliday-1" style="display: block; border: 0;">
+                          </td>
+                          <td width="350" valign="top" style="padding: 20px 0 0 10px;">
+                            <h2 class="roboto"
+                              style="padding-bottom: 10px; font-size: 20px; color: #BB2E26; font-weight: 900; margin: 0;">
+                              $89.95</h2>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              If you like our Z Sonic Pulse, you will love our Z Dental Professional.</p>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              It has 5 presets, it has "30 second Quad timers and a battery that generally lasts 2
+                              months between charges.</p>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              It is powerful with pulsations up to 48,000 per minute to knock plaque right off your
+                              teeth.</p>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              We generally sell this unit for $199.95</p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="text-align: center; padding-top:20px;">
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        but with this promotion it is $89.95</p>
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        Plus we will also include 4 additional brush head replacements totally FREE (a roughly $50
+                        value).</p>
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        Purchase for you, your spouse or family members.</p>
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        (After the FREE Brush Heads, It's like paying $39.95)</p>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Program 2 -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+                  style="padding: 0px 30px;">
+                  <tr>
+                    <td style="position: relative;">
+                      <h2 class="glass-antiqua"
+                        style="position: absolute; top: 40%; left: 50%; transform: translate(-50%,-50%); font-size: 38px; color: #BB2E26; font-weight: 400; margin: 0;">
+                        Program 2</h2>
+                      <img src="./img/Full_Width_Image.png" alt="Full_Width_Image"
+                        style="width: 100%; display: block; border: 0;">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                        <tr>
+                          <td width="350" valign="top" style="padding: 20px 10px 0 0;">
+                            <h2 class="roboto"
+                              style="padding-bottom: 10px; font-size: 20px; color: #BB2E26; font-weight: 900; margin: 0;">
+                              $59.95</h2>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              If you like our Z Sonic Pulse, you will love our Z Dental Professional.</p>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              It is powerful with pulsations up to 48,000 per minute to knock plaque right off your
+                              teeth.</p>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              We generally sell this unit for $199.95</p>
+                          </td>
+                          <td width="180" valign="top" style="padding: 20px 0 0 10px;">
+                            <img src="./img/BlankHoliday-2.png" alt="BlankHoliday-2" style="display: block; border: 0;">
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="text-align: center; padding-top:20px;">
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        but with this promotion it is $89.95</p>
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        Plus we will also include 4 additional brush head replacements totally FREE (a roughly $50
+                        value).</p>
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        Purchase for you, your spouse or family members.</p>
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        (After the FREE Brush Heads, It's like paying $39.95)</p>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Program 3 -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+                  style="padding: 0px 30px;">
+                  <tr>
+                    <td style="position: relative;">
+                      <h2 class="glass-antiqua"
+                        style="position: absolute; top: 40%; left: 50%; transform: translate(-50%,-50%); font-size: 38px; color: #BB2E26; font-weight: 400; margin: 0;">
+                        Program 3</h2>
+                      <img src="./img/Full_Width_Image.png" alt="Full_Width_Image"
+                        style="width: 100%; display: block; border: 0;">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                        <tr>
+                          <td width="180" valign="top" style="padding: 20px 10px 0 0;">
+                            <img src="./img/BlankHoliday-3.png" alt="BlankHoliday-3" style="display: block; border: 0;">
+                          </td>
+                          <td width="350" valign="top" style="padding: 20px 0 0 10px;">
+                            <h2 class="roboto"
+                              style="padding-bottom: 10px; font-size: 20px; color: #BB2E26; font-weight: 900; margin: 0;">
+                              $69.95</h2>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              If you haven't tried our Z Dental Water Flosser, you are really missing out.</p>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              This product is extremely powerful and literally makes flossing easy.</p>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              No string, no food on your hands, no hands in your mouth, avoids the reasons that people
+                              don't like to floss.</p>
+                            <p class="roboto"
+                              style="padding-bottom: 10px; font-size: 15px; color: #004B71; font-weight: 400; margin: 0;">
+                              The benefit is improved oral health since most people don't floss.This unit generally
+                              sells for $109.95</p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="text-align: center; padding-top:40px;">
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        but with this promotion it is $69.95</p>
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        Plus, just like above, we will provide 4 additional brush head replacements for your Sonic
+                        Toothbrush totally FREE (a roughly $50 value)</p>
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        or 4 replacement tips for your Water Flosser (a roughly $30 value).</p>
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 13px; color: #004B71; font-weight: 900; padding-bottom:30px; margin: 0 auto;">
+                        (After the FREE Brush Heads, It's like paying $19.95)</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <!-- Contact Us Section -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td style="text-align: center;">
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 17px; color: #18191F; font-weight: 900; padding:30px 10px 30px; text-align: center; line-height: 1.5; margin: 0 auto;">
+                        Here at <span style="color: #26A9E0; font-size: 17px;">Z Dental</span>, we wish you and your
+                        family & friend's blessings this Christmas/New Year Season and hope for a better 2026, oral
+                        health wise for you and your family! After all, Better Tools, Better Results!</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="background-color: #BB2E26; text-align: center; border-radius: 15px; padding:15px 40px;">
+                      <p class="roboto"
+                        style="display: block; width:fit-content; font-size: 17px; color: #FFFFFF; font-weight: 900; text-align: center; line-height: 24px; margin: 0 auto;">
+                        Give the Gift of a Better Smile to your Friends & Distant Family Keep the Bonus Brush Heads for
+                        you and your Immediate Family</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 25px 0px; text-align: center;">
+                      <p class="roboto"
+                        style="padding-bottom: 20px; font-size: 20px; color: #18191F; font-weight: 900; margin: 0;">Go
+                        to <span
+                          style="color: #26A9E0; font-size: 20px; text-decoration: underline; font-weight: 900;">myzsonic.com/getrh</span>
+                        and</p>
+                      <p class="roboto"
+                        style="padding-bottom: 20px; font-size: 20px; color: #18191F; font-weight: 900; margin: 0;">
+                        enter Promo Code <span
+                          style="padding: 5px 10px; background-color: #BB2E26; color: #FFFFFF; border-radius: 10px; font-weight: 900;">Holiday25</span>
+                      </p>
+                      <p class="roboto"
+                        style="padding-bottom: 20px; font-size: 20px; color: #18191F; font-weight: 900; margin: 0;">to
+                        receive these discounts!</p>
+                      <p class="roboto"
+                        style="padding-bottom: 20px; font-size: 20px; color: #18191F; font-weight: 900; margin: 0;">or
+                        call us directly at</p>
+                      <p class="roboto"
+                        style="padding-bottom: 20px; font-size: 20px; color: #18191F; font-weight: 900; margin: 0;">
+                        <span
+                          style="padding: 5px 10px; background-color: transparent; color: #BB2E26; border-radius: 10px; font-weight: 900; border: 1px solid #BB2E26; font-size: 22px; text-align: center;">
+                          <img src="./img/Phone.png" alt="Phone"
+                            style="padding-right: 10px; vertical-align: middle;">888.228.7706
+                        </span>
+                      </p>
+                      <p class="roboto"
+                        style="padding-bottom: 20px; font-size: 20px; color: #18191F; font-weight: 900; margin: 0;">and
+                        we can enter your order for you.</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td>
+                <img src="./img/EmailFooter.png" alt="EmailFooter" style="width: 100%; display: block; border: 0;">
+              </td>
+            </tr>
+          </table>
+
+          <!-- Footer Text -->
+          <table role="presentation" width="600" cellspacing="0" cellpadding="0" border="0">
+            <tr>
+              <td style="text-align:center;">
+                <p class="roboto"
+                  style="padding-top: 20px; font-size: 16px; color:#64646A; font-weight: 300; margin: 0;">All Rights
+                  Reserved (2025).</p>
+                <p class="roboto"
+                  style="padding-top: 20px; font-size: 16px; color:#A8A49E; font-weight: 400; margin: 0;">
+                  Not interested in email updates? Manage your <a href="#"
+                    style="text-decoration: underline; color: #A8A49E;">email subscription settings</a><br>or <a
+                    href="#" style="text-decoration: underline; color: #A8A49E;">unsubscribe from all emails</a> here.
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+
+</html>
